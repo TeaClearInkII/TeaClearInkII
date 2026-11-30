@@ -6,11 +6,21 @@ import type { DeviceItem } from "@/types/devicesConfig";
 
 export const devicesData: DeviceItem[] = [
 	{
+		id: "xiaomi-13-pro",
+		name: "小米13 Pro",
+		brand: "Xiaomi",
+		category: "mobile",
+		status: "active",
+		specs: "12 GB + 256 GB / 骁龙 8 Gen 2",
+		description: "柒七赠送",
+		image: "/images/device/小米13Pro.jpg",
+	},
+	{
 		id: "honor-play4t-pro",
 		name: "荣耀Play4T Pro",
 		brand: "Honor",
 		category: "mobile",
-		status: "active",
+		status: "archived",
 		specs: "黑色 / 6 GB + 128 GB / 麒麟810",
 		description: "什么时候换手机",
 		image: "/images/device/荣耀Play4T-Pro.webp",
