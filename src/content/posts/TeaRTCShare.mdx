@@ -44,6 +44,13 @@ lang: ""
 
 - 使用FRP软件将本地服务映射到公网可便于朋友长期使用半固定域名地址访问服务
   > FRP可能有带宽限制，延迟可能更高。因此当用户使用域名进行访问时将会自动提示建议用户切换为IPv6直连
+- 适合已有公网 IPv6、又不想为此额外运行一个客户端的场景：FRP 只提供一个半固定的入口地址，访问后会自动跳转到 IPv6 直连
+
+### Tailscale：==无需公网IP与IPv6==
+
+- 使用 Tailscale 组建虚拟局域网，双方登录同一网络后即可通过分配的内网 IP 直接访问服务，无需公网 IP、端口映射或 IPv6
+  > 流量经 WireGuard 加密，优先尝试点对点直连；直连失败时走中继，此时带宽和延迟会受中继节点影响
+- 适合双方都没有公网 IPv6、也不想自建公网服务器的场景，开箱即用，适合朋友之间长期访问
 
 [详细说明](https://github.com/TeaClearInkII/TeaRTC-Share/blob/master/README.md)
 
@@ -57,6 +64,7 @@ QQ群：[219414173](https://qm.qq.com/q/NRMQ0B9kyG)
 - [蓝奏云](https://wwaul.lanzout.com/b00g4f9iva) - 密码：==TeaTea==
 - [123云盘](https://1818650178.share.123pan.cn/123pan/gjihjv-9vTwd)
 - [夸克网盘](https://pan.quark.cn/s/0fc6a68aea08)
+- [百度网盘](https://pan.baidu.com/s/1hNnpjykACIMKJ57MCeHcog?pwd=Tea2) - 提取码：==Tea2==
 
 ## GitHub
 
